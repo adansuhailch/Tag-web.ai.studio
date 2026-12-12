@@ -420,3 +420,88 @@ hr {
   .search-modal-panel { box-shadow: 4px 4px 0 var(--accent-cyan) !important; }
 }
 
+/* Distinctive learning-track and workbench page treatments. */
+.hub-card {
+  min-height: 236px;
+  border-width: 2px !important;
+  border-radius: 5px !important;
+  background: #111b25 !important;
+  box-shadow: 5px 5px 0 var(--neo-shadow);
+}
+.hub-card--html { border-color: var(--accent-html) !important; }
+.hub-card--css { border-color: var(--accent-css) !important; }
+.hub-card--js { border-color: var(--accent-js) !important; }
+.hub-card--html:hover { box-shadow: 7px 7px 0 rgba(232, 93, 63, 0.45); }
+.hub-card--css:hover { box-shadow: 7px 7px 0 rgba(91, 140, 255, 0.45); }
+.hub-card--js:hover { box-shadow: 7px 7px 0 rgba(247, 223, 30, 0.4); }
+
+.catalog-page { --catalog-accent: var(--accent-cyan); }
+.catalog-page--html { --catalog-accent: var(--accent-html); }
+.catalog-page--css { --catalog-accent: var(--accent-css); }
+.catalog-page--javascript { --catalog-accent: var(--accent-js); }
+.catalog-page > div:first-child {
+  border-bottom-width: 2px !important;
+  border-color: var(--border-strong) !important;
+}
+.catalog-page h1 {
+  padding-left: 12px;
+  border-left: 4px solid var(--catalog-accent);
+}
+
+.lesson-page > :first-child {
+  border-color: var(--border-subtle);
+}
+.lesson-page h1 {
+  text-wrap: balance;
+  line-height: 1.08;
+}
+.lesson-page pre,
+.lesson-page code:not(pre code) {
+  font-family: var(--font-mono);
+}
+.lesson-empty-state {
+  border: 2px solid var(--border-strong);
+  background: var(--bg-card);
+  box-shadow: 5px 5px 0 var(--neo-shadow);
+  border-radius: 5px;
+}
+
+.playgrounds-page > div:first-child {
+  border-bottom: 2px solid var(--border-strong) !important;
+  padding-bottom: 1.5rem;
+}
+.playgrounds-page input[type="range"] {
+  accent-color: var(--accent-cyan);
+}
+.playgrounds-page select,
+.playgrounds-page input:not([type="range"]) {
+  background-color: #080d13;
+  border: 2px solid var(--border-subtle);
+}
+
+.quiz-page {
+  --quiz-accent: var(--accent-cyan);
+}
+.quiz-page > div:first-child {
+  border-color: var(--border-strong);
+}
+.quiz-page button[aria-pressed="true"],
+.quiz-page button[aria-checked="true"] {
+  border-color: var(--quiz-accent);
+  box-shadow: 3px 3px 0 var(--neo-shadow);
+}
+
+.learning-space-page > div:first-child {
+  border-bottom: 2px solid var(--border-strong) !important;
+}
+.learning-space-page textarea {
+  min-height: 120px;
+  background: #080d13;
+  border: 2px solid var(--border-subtle);
+}
+
+@media (max-width: 640px) {
+  .hub-card { min-height: 0; }
+  .catalog-page h1 { padding-left: 9px; }
+}
+
