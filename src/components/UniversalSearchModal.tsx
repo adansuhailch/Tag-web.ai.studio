@@ -107,9 +107,9 @@ export const UniversalSearchModal: React.FC<UniversalSearchModalProps> = ({
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="w-full max-w-2xl overflow-hidden rounded-xl border border-[#1e293b] bg-[#0b0f19] shadow-2xl">
+      <div className="search-modal-panel w-full max-w-2xl overflow-hidden rounded-xl border border-[#1e293b] bg-[#0b0f19] shadow-2xl">
         {/* Search Input Row */}
-        <div className="flex items-center gap-3 border-b border-[#1e293b] px-4 py-3">
+        <div className="search-modal-header flex items-center gap-3 border-b border-[#1e293b] px-4 py-3">
           <Search className="h-5 w-5 shrink-0 text-[#64ffda]" aria-hidden="true" />
           <input
             ref={inputRef}
@@ -143,7 +143,7 @@ export const UniversalSearchModal: React.FC<UniversalSearchModalProps> = ({
         </div>
 
         {/* Technology Filter Tabs */}
-        <div className="flex items-center gap-2 border-b border-[#1e293b] bg-[#0d1117] px-4 py-2">
+        <div className="search-filter-bar flex items-center gap-2 border-b border-[#1e293b] bg-[#0d1117] px-4 py-2">
           {(['all', 'html', 'css', 'javascript'] as const).map((t) => (
             <button
               key={t}
@@ -189,7 +189,7 @@ export const UniversalSearchModal: React.FC<UniversalSearchModalProps> = ({
                     navigate(buildLessonUrl(lesson.tech, lesson.id));
                     onClose();
                   }}
-                  className={`flex w-full items-center justify-between gap-4 rounded-lg px-3.5 py-2.5 text-left transition-colors ${
+                  className={`search-result flex w-full items-center justify-between gap-4 rounded-lg px-3.5 py-2.5 text-left transition-colors ${
                     selected ? 'bg-[#0d1326] ring-1 ring-[#64ffda]/50' : 'hover:bg-[#0d1326]/70'
                   }`}
                 >
