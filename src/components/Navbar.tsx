@@ -31,7 +31,7 @@ export const Navbar: React.FC<NavbarProps> = ({ route, navigate, onOpenSearch })
 
   return (
     <>
-      <header className="sticky top-0 z-40 border-b border-[#1e293b] bg-[#0b0f19]/95 backdrop-blur-md">
+      <header className="site-header sticky top-0 z-40 border-b border-[#1e293b] bg-[#0b0f19]/95">
         <div className="mx-auto flex max-w-[1280px] items-center justify-between gap-8 px-4 py-3 sm:px-6">
           {/* Zone 1: Brand Mark + Wordmark (single line, no pills or subtext) */}
           <a
@@ -40,7 +40,7 @@ export const Navbar: React.FC<NavbarProps> = ({ route, navigate, onOpenSearch })
               e.preventDefault();
               handleNav('/');
             }}
-            className="flex shrink-0 items-center gap-2.5 whitespace-nowrap text-lg font-bold tracking-tight text-[#f8fafc] transition-opacity hover:opacity-90"
+            className="brand-link flex shrink-0 items-center gap-2.5 whitespace-nowrap text-lg font-bold tracking-tight text-[#f8fafc] transition-opacity hover:opacity-90"
           >
             <img
               src="/assets/tag-web-logo.svg"
@@ -140,7 +140,7 @@ export const Navbar: React.FC<NavbarProps> = ({ route, navigate, onOpenSearch })
         {mobileOpen && (
           <nav
             aria-label="Mobile Navigation"
-            className="border-t border-[#1e293b] bg-[#0b0f19] px-4 py-4 md:hidden"
+            className="mobile-nav border-t border-[#1e293b] bg-[#0b0f19] px-4 py-4 md:hidden"
           >
             <div className="flex flex-col gap-2">
               <button

@@ -20,7 +20,7 @@ interface CodeMirrorEditorProps {
 
 const tagWebTheme = EditorView.theme({
   '&': {
-    backgroundColor: '#010409',
+    backgroundColor: '#080b10',
     color: '#f8fafc',
     fontSize: '13.5px',
     fontFamily: "'JetBrains Mono', ui-monospace, monospace",
@@ -32,15 +32,15 @@ const tagWebTheme = EditorView.theme({
     lineHeight: '1.6',
   },
   '.cm-gutters': {
-    backgroundColor: '#0b0f19',
+    backgroundColor: '#111b25',
     color: '#64748b',
-    borderRight: '1px solid #1e293b',
+    borderRight: '2px solid #344454',
   },
   '.cm-activeLine': {
     backgroundColor: 'rgba(100, 255, 218, 0.05)',
   },
   '.cm-activeLineGutter': {
-    backgroundColor: '#0d1326',
+    backgroundColor: '#192633',
     color: '#64ffda',
   },
 });
@@ -126,7 +126,7 @@ export const CodeMirrorEditor: React.FC<CodeMirrorEditorProps> = ({
     <div
       ref={hostRef}
       aria-label="Interactive CodeMirror Code Editor"
-      className="overflow-hidden rounded-lg border border-[#1e293b]"
+      className="code-editor-host overflow-hidden rounded-lg border border-[#1e293b]"
     />
   );
 };

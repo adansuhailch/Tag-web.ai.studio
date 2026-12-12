@@ -134,7 +134,7 @@ export const PlaygroundsPage: React.FC<PlaygroundsPageProps> = ({ initialTab }) 
     boxSizing === 'border-box' ? Math.max(0, boxHeight - boxPadding * 2 - boxBorder * 2) : boxHeight;
 
   return (
-    <div className="mx-auto max-w-[1280px] px-4 py-8 sm:px-6">
+    <div className="playgrounds-page mx-auto max-w-[1280px] px-4 py-8 sm:px-6">
       <div className="border-b border-[#1e293b] pb-6">
         <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#60a5fa]">
           Visual CSS Experimentation Labs

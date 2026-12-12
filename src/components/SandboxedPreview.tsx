@@ -63,8 +63,8 @@ function buildSandboxedSrcDoc(code: string, tech: TechType, channelId: string): 
 <head>
 <meta charset="UTF-8">
 <style>
-  body { margin: 0; padding: 16px; background: #010409; color: #94a3b8; font-family: system-ui, sans-serif; font-size: 13px; }
-  .hint { border: 1px dashed #1e293b; border-radius: 8px; padding: 12px; }
+  body { margin: 0; padding: 16px; background: #080b10; color: #a5b2c1; font-family: system-ui, sans-serif; font-size: 13px; }
+  .hint { border: 2px solid #344454; border-radius: 4px; padding: 12px; }
   strong { color: #64ffda; }
 </style>
 ${consoleBridge}
@@ -89,7 +89,7 @@ ${consoleBridge}
 <head>
 <meta charset="UTF-8">
 <style>
-  body { margin: 0; background: #0d1117; color: #f8fafc; font-family: system-ui, sans-serif; }
+  body { margin: 0; background: #0e151e; color: #f3f6fb; font-family: system-ui, sans-serif; }
 </style>
 ${consoleBridge}
 </head>
@@ -149,7 +149,7 @@ export const SandboxedPreview: React.FC<SandboxedPreviewProps> = ({
   return (
     <div className="flex flex-col gap-3">
       {/* Live Sandboxed Viewport */}
-      <div className="overflow-hidden rounded-lg border border-[#1e293b] bg-[#010409]">
+      <div className="sandbox-frame-shell overflow-hidden rounded-lg border border-[#1e293b] bg-[#080b10]">
         <div className="flex items-center justify-between border-b border-[#1e293b] bg-[#0b0f19] px-3 py-2">
           <span className="font-mono text-xs text-[#94a3b8]">
             Sandboxed Preview (isolated origin)

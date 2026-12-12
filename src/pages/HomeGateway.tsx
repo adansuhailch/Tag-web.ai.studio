@@ -100,9 +100,9 @@ export const HomeGateway: React.FC<HomeGatewayProps> = ({ navigate, onOpenSearch
   return (
     <div className="mx-auto max-w-[1280px] px-4 py-8 sm:px-6 lg:py-12">
       {/* Developer Console Gateway Hero */}
-      <section aria-labelledby="gateway-title" className="card-surface card-hard-shadow overflow-hidden">
+      <section aria-labelledby="gateway-title" className="card-surface card-hard-shadow gateway-shell overflow-hidden">
         {/* Console Window Header */}
-        <div className="flex items-center justify-between border-b border-[#1e293b] bg-[#0b0f19] px-4 py-2.5">
+        <div className="console-titlebar flex items-center justify-between border-b border-[#1e293b] bg-[#0b0f19] px-4 py-2.5">
           <div className="flex items-center gap-2 text-xs text-[#94a3b8]">
             <Terminal className="h-4 w-4 text-[#64ffda]" aria-hidden="true" />
             <span className="font-mono font-medium text-[#f8fafc]">tag-web / workspace</span>
@@ -115,11 +115,11 @@ export const HomeGateway: React.FC<HomeGatewayProps> = ({ navigate, onOpenSearch
         </div>
 
         {/* Main Console Body */}
-        <div className="grid gap-8 p-6 sm:p-10 lg:grid-cols-12 lg:items-center">
+        <div className="gateway-layout grid gap-8 p-6 sm:p-10 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-7">
             <h1
               id="gateway-title"
-              className="font-display text-3xl font-extrabold tracking-tight text-[#f8fafc] text-balance sm:text-5xl"
+              className="gateway-title font-display text-3xl font-extrabold tracking-tight text-[#f8fafc] text-balance sm:text-5xl"
             >
               Learn HTML, CSS, and JavaScript inside an interactive developer workspace.
             </h1>
@@ -159,7 +159,7 @@ export const HomeGateway: React.FC<HomeGatewayProps> = ({ navigate, onOpenSearch
 
           {/* Right Technical Ecosystem Panel */}
           <div className="lg:col-span-5">
-            <div className="rounded-xl border border-[#1e293b] bg-[#010409] p-5 font-mono text-xs leading-6 text-[#94a3b8]">
+            <div className="inventory-panel rounded-xl border border-[#1e293b] bg-[#010409] p-5 font-mono text-xs leading-6 text-[#94a3b8]">
               <div className="mb-3 flex items-center justify-between border-b border-[#1e293b] pb-2 text-[#f8fafc]">
                 <span>Curriculum Inventory</span>
                 <span className="text-[#64ffda]">Ready</span>
@@ -194,7 +194,7 @@ export const HomeGateway: React.FC<HomeGatewayProps> = ({ navigate, onOpenSearch
       </section>
 
       {/* Marketing Information Bar (Zero-pill clean text bar) */}
-      <section aria-label="Platform Highlights" className="mt-6 rounded-xl border border-[#1e293b] bg-[#0d1117] px-5 py-3.5">
+      <section aria-label="Platform Highlights" className="platform-strip mt-6 rounded-xl border border-[#1e293b] bg-[#0d1117] px-5 py-3.5">
         <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs font-medium text-[#94a3b8] sm:text-sm">
           <span className="text-[#64ffda]">100% Free</span>
           <span aria-hidden="true">·</span>
@@ -242,7 +242,7 @@ export const HomeGateway: React.FC<HomeGatewayProps> = ({ navigate, onOpenSearch
             <button
               type="button"
               onClick={() => setSelectedTech('html')}
-              className={`card-surface group flex flex-col justify-between p-6 text-left transition-transform duration-150 hover:-translate-y-0.5 ${TECH_CONFIG.html.borderClass}`}
+              className={`card-surface tech-card tech-card--html group flex flex-col justify-between p-6 text-left transition-transform duration-150 hover:-translate-y-0.5 ${TECH_CONFIG.html.borderClass}`}
             >
               <div>
                 <div className="flex items-center justify-between">
@@ -267,7 +267,7 @@ export const HomeGateway: React.FC<HomeGatewayProps> = ({ navigate, onOpenSearch
             <button
               type="button"
               onClick={() => setSelectedTech('css')}
-              className={`card-surface group flex flex-col justify-between p-6 text-left transition-transform duration-150 hover:-translate-y-0.5 ${TECH_CONFIG.css.borderClass}`}
+              className={`card-surface tech-card tech-card--css group flex flex-col justify-between p-6 text-left transition-transform duration-150 hover:-translate-y-0.5 ${TECH_CONFIG.css.borderClass}`}
             >
               <div>
                 <div className="flex items-center justify-between">
@@ -292,7 +292,7 @@ export const HomeGateway: React.FC<HomeGatewayProps> = ({ navigate, onOpenSearch
             <button
               type="button"
               onClick={() => setSelectedTech('javascript')}
-              className={`card-surface group flex flex-col justify-between p-6 text-left transition-transform duration-150 hover:-translate-y-0.5 ${TECH_CONFIG.javascript.borderClass}`}
+              className={`card-surface tech-card tech-card--js group flex flex-col justify-between p-6 text-left transition-transform duration-150 hover:-translate-y-0.5 ${TECH_CONFIG.javascript.borderClass}`}
             >
               <div>
                 <div className="flex items-center justify-between">
@@ -316,7 +316,7 @@ export const HomeGateway: React.FC<HomeGatewayProps> = ({ navigate, onOpenSearch
           </div>
         ) : (
           /* Stage 2: Choose a Topic */
-          <div className="card-surface mt-6 p-6">
+          <div className="card-surface topic-panel mt-6 p-6">
             <div className="flex flex-col justify-between gap-4 border-b border-[#1e293b] pb-5 md:flex-row md:items-center">
               <div>
                 <h3 className={`font-display text-xl font-bold ${TECH_CONFIG[selectedTech].textClass}`}>
@@ -336,7 +336,7 @@ export const HomeGateway: React.FC<HomeGatewayProps> = ({ navigate, onOpenSearch
               </button>
             </div>
 
-            <div className="mt-5 flex items-center gap-3 rounded-lg border border-[#1e293b] bg-[#010409] px-3.5 py-2.5">
+            <div className="topic-search mt-5 flex items-center gap-3 rounded-lg border border-[#1e293b] bg-[#010409] px-3.5 py-2.5">
               <Search className="h-4 w-4 text-[#94a3b8]" aria-hidden="true" />
               <input
                 type="search"
@@ -363,7 +363,7 @@ export const HomeGateway: React.FC<HomeGatewayProps> = ({ navigate, onOpenSearch
                       key={topic.id}
                       type="button"
                       onClick={() => navigate(buildLessonUrl(topic.tech, topic.id))}
-                      className="flex flex-col justify-between rounded-lg border border-[#1e293b] bg-[#0d1117] p-4 text-left transition-colors hover:border-[#64ffda]"
+                      className="topic-card flex flex-col justify-between rounded-lg border border-[#1e293b] bg-[#0d1117] p-4 text-left transition-colors hover:border-[#64ffda]"
                     >
                       <div>
                         <div className="flex items-center justify-between gap-2 text-xs text-[#94a3b8]">
@@ -400,7 +400,7 @@ export const HomeGateway: React.FC<HomeGatewayProps> = ({ navigate, onOpenSearch
           <button
             type="button"
             onClick={() => navigate('/playgrounds')}
-            className="card-surface p-5 text-left transition-colors hover:border-[#64ffda]"
+            className="card-surface tool-card p-5 text-left transition-colors hover:border-[#64ffda]"
           >
             <Layers className="h-5 w-5 text-[#60a5fa]" aria-hidden="true" />
             <h3 className="mt-3 font-display text-base font-bold text-[#f8fafc]">CSS Playgrounds</h3>
@@ -412,7 +412,7 @@ export const HomeGateway: React.FC<HomeGatewayProps> = ({ navigate, onOpenSearch
           <button
             type="button"
             onClick={() => navigate('/quizzes')}
-            className="card-surface p-5 text-left transition-colors hover:border-[#64ffda]"
+            className="card-surface tool-card p-5 text-left transition-colors hover:border-[#64ffda]"
           >
             <CheckCircle2 className="h-5 w-5 text-[#64ffda]" aria-hidden="true" />
             <h3 className="mt-3 font-display text-base font-bold text-[#f8fafc]">Unified Quizzes</h3>
@@ -424,7 +424,7 @@ export const HomeGateway: React.FC<HomeGatewayProps> = ({ navigate, onOpenSearch
           <button
             type="button"
             onClick={() => navigate('/cheatsheets')}
-            className="card-surface p-5 text-left transition-colors hover:border-[#64ffda]"
+            className="card-surface tool-card p-5 text-left transition-colors hover:border-[#64ffda]"
           >
             <FileText className="h-5 w-5 text-[#e34c26]" aria-hidden="true" />
             <h3 className="mt-3 font-display text-base font-bold text-[#f8fafc]">HTML Cheatsheets</h3>
@@ -436,7 +436,7 @@ export const HomeGateway: React.FC<HomeGatewayProps> = ({ navigate, onOpenSearch
           <button
             type="button"
             onClick={() => navigate('/paths')}
-            className="card-surface p-5 text-left transition-colors hover:border-[#64ffda]"
+            className="card-surface tool-card p-5 text-left transition-colors hover:border-[#64ffda]"
           >
             <Route className="h-5 w-5 text-[#f7df1e]" aria-hidden="true" />
             <h3 className="mt-3 font-display text-base font-bold text-[#f8fafc]">Learning Paths</h3>

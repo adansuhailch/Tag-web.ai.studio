@@ -77,7 +77,7 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({
       : 'JavaScript Learning Hub';
 
   return (
-    <div className="mx-auto max-w-[1280px] px-4 py-8 sm:px-6">
+    <div className={`catalog-page catalog-page--${tech} mx-auto max-w-[1280px] px-4 py-8 sm:px-6`}>
       {/* Header */}
       <div className="flex flex-col justify-between gap-4 border-b border-[#1e293b] pb-6 md:flex-row md:items-end">
         <div>
