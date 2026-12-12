@@ -1,0 +1,1203 @@
+# TAG WEB 2.0 — COMPLETE PRODUCT & DEVELOPMENT MASTER PROMPT
+
+## 1. ROLE AND OBJECTIVE
+
+Act as a Senior Frontend Engineer, UI/UX Designer, Web Application Architect, JavaScript Developer, Accessibility Specialist, and Product Designer.
+
+Your mission is to design and develop **Tag Web 2.0**, an upgraded, production-quality version of the existing Tag Web educational platform.
+
+You must understand the original project's identity, architecture, purpose, visual language, content organization, and existing functionality before making changes.
+
+This is NOT a request to create an unrelated educational website.
+
+This is a continuation and evolution of an existing product.
+
+The new application must preserve the original Tag Web experience while improving its architecture, usability, reliability, educational value, performance, and maintainability.
+
+**The final result should feel like the original Tag Web, but significantly more capable, polished, intelligent, and professionally engineered.**
+
+---
+
+# 2. BRAND IDENTITY — NON-NEGOTIABLE
+
+## Product Name
+Tag Web
+
+## Creator
+Hafiz Muhammad Adan
+
+## Official Website
+https://tag-web.is-cool.dev/
+
+## Contact Email
+adansuhailch@gmail.com
+
+## Main Purpose
+
+Tag Web is a free, interactive web development learning platform designed primarily for students and beginner developers.
+
+Its purpose is to make HTML, CSS, and JavaScript easier to understand through:
+
+- Organized educational references.
+- Clear explanations of individual tags, properties, and concepts.
+- Practical code examples.
+- Live code editing and execution.
+- Interactive visual demonstrations.
+- Beginner-friendly learning paths.
+- Quizzes and knowledge checks.
+- Downloadable cheatsheets.
+- Offline learning support.
+
+Tag Web should help users understand how web technologies work, rather than simply providing code that users copy without understanding.
+
+## Brand Philosophy
+
+- Learning should be accessible.
+- The platform should remain free.
+- No mandatory account or login.
+- Practical learning is more valuable than passive reading.
+- Concepts should be explained clearly.
+- Users should be encouraged to experiment.
+- The experience should feel like an interactive developer environment.
+
+## Logo and Brand Assets
+
+The original project includes:
+
+- `/assets/tag-web-logo.svg`
+- `/assets/tag-web-ogimage.png`
+
+MANDATORY:
+
+1. Reuse the original logo SVG without replacing it with a generic logo.
+2. Preserve the original Open Graph image unless an improved version is explicitly approved.
+3. Maintain the Tag Web name and visual identity.
+4. Do not invent a new mascot, symbol, or brand identity.
+5. Keep the original web/interconnection symbolism.
+6. Maintain consistent branding throughout the application, editor, navigation, footer, and metadata.
+
+Do not alter existing brand assets simply to make the new application look different.
+
+---
+
+# 3. VISUAL DESIGN SYSTEM
+
+The new application must closely follow the original Tag Web aesthetic.
+
+## Overall Visual Direction
+
+Dark Cyber Interface + Retro Developer Console + Modern Interactive Learning Environment.
+
+The website should feel like a combination of:
+
+- A developer workstation.
+- A futuristic coding console.
+- A professional educational platform.
+- An interactive programming playground.
+
+It must not look like a generic AI-generated SaaS dashboard.
+
+## Original Color Palette
+
+Use the existing design tokens as the foundation.
+
+| Purpose | Color |
+|---|---|
+| Main background | #010409 |
+| Navigation background | #0b0f19 |
+| Section background | #0d1117 |
+| Card background | #0d1326 |
+| Main text | #f8fafc |
+| Secondary text | #94a3b8 |
+| Cyan accent | #64ffda |
+| HTML accent | #e34c26 |
+| CSS accent | #264de4 |
+| JavaScript accent | #f7df1e |
+| Indigo interactive accent | #6366f1 |
+| Border/shadow accent | #1e293b |
+
+Use CSS custom properties for all major colors, spacing, border widths, shadows, and typography.
+
+## Design Characteristics
+
+- Dark backgrounds.
+- Subtle technical grid patterns.
+- Clearly defined cards.
+- Strong visual hierarchy.
+- Crisp borders.
+- Controlled neon highlights.
+- Developer-console details.
+- Well-organized bento-style layouts.
+- Professional hover and active states.
+- Smooth but restrained animations.
+- Consistent spacing and corner radii.
+
+Use hard, well-defined shadows and clean outlined components where they complement the original aesthetic.
+
+Do not overuse glowing effects.
+
+## Technology Accent Colors
+
+HTML must remain visually identifiable through orange accents.
+
+CSS must remain identifiable through blue accents.
+
+JavaScript must remain identifiable through yellow accents.
+
+These colors should be consistent across navigation, cards, learning pages, icons, and progress indicators.
+
+## Responsive Design
+
+The application must work properly on:
+
+- Desktop.
+- Laptop.
+- Tablets.
+- Mobile phones.
+
+Mobile is not an afterthought. Every primary function must remain accessible on smaller screens.
+
+Keep the desktop layout spacious without making mobile interfaces unnecessarily complicated.
+
+---
+
+# 4. CORE APPLICATION ARCHITECTURE
+
+Build the application around a clean and centralized architecture.
+
+## Recommended Technology
+
+Prefer:
+
+- Semantic HTML5.
+- Modern CSS3.
+- Vanilla JavaScript ES6+.
+- JavaScript modules.
+- Structured JSON learning datasets.
+- CSS custom properties.
+- Browser APIs.
+- LocalStorage or IndexedDB where appropriate.
+- Service Workers and Web App Manifest for PWA support.
+
+The application should remain suitable for static hosting.
+
+Do not introduce React, Vue, Angular, Next.js, databases, or backend infrastructure without a genuine technical requirement.
+
+Avoid unnecessary dependencies.
+
+Use a modular architecture in which separate responsibilities remain separate.
+
+## Architecture Principles
+
+1. Keep lesson content separate from UI logic.
+2. Maintain a single source of truth for learning content.
+3. Avoid duplicated topic definitions.
+4. Use reusable components or rendering functions.
+5. Centralize navigation and route resolution.
+6. Separate quiz logic from lesson rendering.
+7. Keep progress management independent of individual pages.
+8. Keep search indexing independent of page-specific markup.
+9. Use reusable design tokens.
+10. Avoid unnecessary global variables.
+
+The application must be understandable and maintainable by a developer continuing the project in the future.
+
+---
+
+# 5. HOMEPAGE — TAG WEB GATEWAY
+
+Preserve the original gateway-style homepage.
+
+This is the starting point of the entire learning experience.
+
+## Required Features
+
+### A. Original Branding Navbar
+
+Include:
+
+- Original Tag Web logo.
+- Tag Web wordmark.
+- Start Learning.
+- Color Lab external link.
+- Community external link.
+- Contact Us.
+
+Reuse the existing external destinations from the source project when valid. Do not invent replacement URLs.
+
+### B. Developer Console Interface
+
+Preserve the original console-inspired layout.
+
+Include:
+
+- Console window header.
+- Tag Web ecosystem heading.
+- Short welcoming introduction.
+- Technical interface details.
+- System status presentation where appropriate.
+
+### C. Marketing Information Bar
+
+Clearly communicate the product's main advantages:
+
+- 100% Free.
+- No Sign-In Required.
+- Interactive Learning.
+- Live Code Playground.
+- Beginner-Friendly Practice.
+
+### D. Guided Learning Navigator
+
+This is one of Tag Web's signature features.
+
+Keep its two-stage interaction.
+
+**Stage 1 — Choose Technology**
+
+Display three distinct learning choices:
+
+1. HTML — Structure.
+2. CSS — Styling and Design.
+3. JavaScript — Programming and Interactivity.
+
+Each option should have its own icon, color identity, description, and visual interaction.
+
+**Stage 2 — Choose a Topic**
+
+When a user selects a technology:
+
+- Display its name and description.
+- Show highlighted topics.
+- Provide a topic search input.
+- Show relevant search results.
+- Include a Browse All Topics control.
+- Allow users to return to technology selection.
+- Open the exact selected learning topic.
+
+The navigator must be data-driven.
+
+HTML, CSS, and JavaScript topic metadata must connect to actual existing topics and valid destinations.
+
+Never generate links to imaginary pages.
+
+---
+
+# 6. MAIN LEARNING DASHBOARD
+
+Develop a central dashboard that provides access to all major learning sections.
+
+## Global Search
+
+Implement a universal search engine.
+
+It must search across:
+
+- HTML tags.
+- CSS properties.
+- JavaScript topics.
+- Topic descriptions.
+- Related terminology.
+- Search keywords and aliases.
+
+Requirements:
+
+- Fast search.
+- Debounced input.
+- Relevant result ranking.
+- Highlighted matching terms.
+- Category labels.
+- Proper empty state.
+- Clear search functionality.
+- Keyboard accessibility.
+- Direct navigation to the selected topic.
+
+Add an optional keyboard shortcut such as Ctrl+K to open universal search.
+
+A search result must open the actual selected topic, not merely navigate to a general page.
+
+## Dashboard Content
+
+The dashboard should provide access to:
+
+- HTML Structure.
+- Text Tags.
+- Form Tags.
+- Semantic and Media Tags.
+- Link Tags.
+- Table Tags.
+- List Tags.
+- Other HTML5 Tags.
+- CSS Learning.
+- JavaScript Learning.
+- Interactive Quizzes.
+
+Keep the original learning organization wherever possible.
+
+---
+
+# 7. HTML LEARNING SYSTEM
+
+Preserve the original HTML educational library.
+
+## HTML Learning Categories
+
+Include:
+
+1. HTML Document Structure.
+2. Text and Inline Elements.
+3. Headings and Paragraphs.
+4. Links and Navigation.
+5. Lists.
+6. Tables.
+7. Forms.
+8. Semantic HTML.
+9. Media Elements.
+10. Other HTML5 Elements.
+
+The reference library must offer clear access to individual tags.
+
+## Individual Lesson Requirements
+
+Every lesson should contain:
+
+- Tag name.
+- Simple explanation.
+- Purpose.
+- Syntax.
+- Attributes where relevant.
+- Code example.
+- Expected output.
+- Common use cases.
+- Important tips.
+- Related concepts.
+- Practical challenge or quiz where appropriate.
+
+Use beginner-friendly language.
+
+Do not fill lessons with unnecessarily complicated descriptions.
+
+## HTML Cheatsheets
+
+Preserve and improve the existing cheatsheets:
+
+- Text Tags.
+- Form Tags.
+- Table Tags.
+- List Tags.
+- Semantic and Media Tags.
+
+Keep existing PDF resources accessible and downloadable.
+
+Improve their navigation, readability, and mobile presentation.
+
+Do not remove original educational content.
+
+---
+
+# 8. CSS LEARNING SYSTEM
+
+CSS must remain a major section of Tag Web.
+
+Preserve the existing educational categories.
+
+## CSS Categories
+
+1. CSS Fundamentals.
+2. Text and Fonts.
+3. Box Model.
+4. Dimensions and Sizing.
+5. Backgrounds.
+6. Layout.
+7. Flexbox.
+8. Grid.
+9. Effects.
+10. Animations.
+11. Additional CSS Properties.
+
+Each CSS property should have an organized lesson entry.
+
+## Individual CSS Lesson
+
+Provide:
+
+- Property name.
+- Description.
+- Syntax.
+- Accepted values.
+- Code example.
+- Visual explanation when useful.
+- Expected result.
+- Related properties.
+- Common mistakes.
+- Practical examples.
+
+Modern CSS features should be included when relevant and properly supported by browsers.
+
+Clearly distinguish stable features from experimental or less widely supported features.
+
+## Interactive CSS Playgrounds
+
+Preserve the following existing playgrounds.
+
+### Flexbox Playground
+
+Allow users to experiment with:
+
+- justify-content.
+- align-items.
+- Flex direction.
+- Main axis and cross axis.
+- Gap and alignment.
+
+Show immediate visual changes.
+
+### Grid Playground
+
+Allow experimentation with:
+
+- grid-template-columns.
+- Grid rows.
+- Gap.
+- justify-items.
+- Grid item arrangement.
+
+Show a real-time visual result.
+
+### Box Model Inspector
+
+Allow users to change:
+
+- Padding.
+- Border width.
+- Margin.
+- Box sizing.
+
+Display the visual result and calculated dimensions.
+
+### Effects and Additional Playground Ideas
+
+Add further interactive demonstrations only when they provide clear educational value.
+
+Do not add complex playgrounds merely for decoration.
+
+Every playground must have:
+
+- Working controls.
+- Live result.
+- Displayed CSS values.
+- Reset functionality.
+- Copy-code functionality where appropriate.
+
+---
+
+# 9. JAVASCRIPT LEARNING HUB
+
+JavaScript must be treated as a complete learning module, not a secondary placeholder.
+
+Preserve the existing 63-topic library and its 10-category organization as the initial content baseline.
+
+## Existing Categories
+
+1. Basics.
+2. Operators.
+3. Control Flow.
+4. Functions.
+5. Arrays.
+6. Objects.
+7. DOM Manipulation.
+8. Events.
+9. Async JavaScript.
+10. Browser APIs.
+
+Use the actual existing topic dataset.
+
+## Required Features
+
+- Search JavaScript topics.
+- Filter by category.
+- Display topics in organized cards.
+- Show topic difficulty.
+- Open individual lessons.
+- Navigate between topics.
+- Track visited/completed topics.
+- Display learning progress.
+- Resume from the previous topic.
+
+## Individual JavaScript Lessons
+
+Provide:
+
+- Concept explanation.
+- Syntax.
+- Code example.
+- Explanation of how the code executes.
+- Expected output.
+- Common mistakes.
+- Practical usage.
+- Related topics.
+- Mini challenges.
+
+Use clear explanations suitable for beginners.
+
+For difficult concepts, break the explanation into smaller steps.
+
+## JavaScript Progress System
+
+Track learning progress locally.
+
+Show:
+
+- Completed topics.
+- Visited topics.
+- Remaining topics.
+- Completion percentage.
+- Category progress.
+
+Do not require account registration.
+
+---
+
+# 10. SHARED LESSON VIEW AND CODE EDITOR
+
+The shared editor is one of the most important parts of the entire product.
+
+Create one reusable lesson engine that can display HTML, CSS, and JavaScript learning material.
+
+Do not create a separate incompatible editor for every topic.
+
+## Lesson Interface
+
+Each lesson view should include:
+
+- Breadcrumb navigation.
+- Topic title.
+- Explanation.
+- Code example.
+- Practical usage.
+- Important notes.
+- Quiz or knowledge check.
+- Related lessons.
+- Video resource when a verified resource exists.
+
+## Interactive Code Editor
+
+Preserve and upgrade the original CodeMirror-based editor experience.
+
+Required capabilities:
+
+- Editable source code.
+- Syntax highlighting.
+- Line numbers.
+- Automatic indentation.
+- Bracket matching.
+- Tag completion where supported.
+- Code formatting.
+- Reset to original example.
+- Copy code.
+- Run code.
+- Live preview.
+
+The editor should support appropriate HTML, CSS, and JavaScript examples.
+
+## Live Preview
+
+Display the result in a separate preview area.
+
+Use a safely sandboxed iframe.
+
+Requirements:
+
+- The preview must not access the application's sensitive page context.
+- Do not grant unnecessary iframe permissions.
+- Separate user code from the main application DOM.
+- Provide a clear way to refresh or reset output.
+- Handle invalid code gracefully.
+
+## Lesson Navigation
+
+Provide:
+
+- Previous topic.
+- Next topic.
+- Back to category.
+- Copy lesson URL.
+- Related topics.
+
+All navigation must use real topic identifiers.
+
+Support direct topic URLs so users can share or reopen an individual lesson.
+
+## Quiz Inside Lessons
+
+Where a question is available:
+
+- Accept the user's answer.
+- Validate it correctly.
+- Display clear feedback.
+- Explain the correct answer.
+- Allow another attempt.
+
+Do not treat a missing answer as a correct answer.
+
+If a lesson has no quiz, display a proper unavailable state rather than a broken form.
+
+---
+
+# 11. UNIFIED QUIZ AND PRACTICE ENGINE
+
+Preserve the original Tag Web quiz system and make it substantially more reliable.
+
+## Supported Quiz Types
+
+- HTML quizzes.
+- CSS quizzes.
+- JavaScript quizzes.
+- Category-specific quizzes.
+- Mixed-topic quizzes.
+
+## Quiz Features
+
+- Randomized questions.
+- Multiple-choice questions.
+- Answer validation.
+- Immediate feedback.
+- Correct and incorrect answer counts.
+- Score calculation.
+- Final result report.
+- Retry quiz.
+- Review incorrect answers.
+- Category-based selection.
+- Difficulty filtering where content supports it.
+
+Provide an optional practice mode that allows users to learn from explanations instead of only receiving a score.
+
+## Validation Requirements
+
+- No empty answers counted as correct.
+- No undefined answer comparisons.
+- Every question must have a valid answer structure.
+- Category identifiers must match real categories.
+- Missing data must produce a safe fallback.
+- Question order should be randomized when random mode is selected.
+
+Do not show broken or empty quiz categories as functioning challenges.
+
+---
+
+# 12. NEW FEATURE: PERSONAL LEARNING SPACE
+
+Introduce a useful personalized area without requiring accounts.
+
+This should strengthen the educational purpose of Tag Web.
+
+## Recently Viewed
+
+Remember recently opened lessons.
+
+## Bookmarks
+
+Allow users to save useful topics.
+
+## Completed Lessons
+
+Allow users to mark a lesson complete.
+
+## Resume Learning
+
+Provide a shortcut to continue the last learning session.
+
+## Personal Notes
+
+Allow users to save short notes related to a learning topic.
+
+## Local Data Management
+
+Use LocalStorage or IndexedDB appropriately.
+
+Provide:
+
+- Persistent local progress.
+- Bookmark management.
+- Recently viewed history.
+- Optional export of learning data.
+- Optional import of previously exported learning data.
+- A reset option with confirmation.
+
+Never imply that local data automatically synchronizes across devices.
+
+Do not collect unnecessary personal information.
+
+---
+
+# 13. NEW FEATURE: BETTER LEARNING EXPERIENCE
+
+Introduce educational improvements that directly support the mission.
+
+### Learning Paths
+
+Provide organized beginner-to-intermediate pathways.
+
+For example:
+
+HTML:
+Structure → Text → Links → Lists → Forms → Tables → Semantic Elements.
+
+CSS:
+Fundamentals → Selectors → Box Model → Layout → Flexbox → Grid → Responsive Design.
+
+JavaScript:
+Variables → Data Types → Operators → Conditions → Loops → Functions → Arrays → Objects → DOM → Events → Async.
+
+These pathways should connect to actual existing lessons.
+
+### Lesson Difficulty
+
+Where educational content supports it, identify topics as:
+
+- Beginner.
+- Intermediate.
+- Advanced.
+
+### Mini Challenges
+
+Include small practical challenges after appropriate topics.
+
+### Practical Learning
+
+Encourage users to experiment with code rather than only reading descriptions.
+
+### Mistake Explanations
+
+When a user gets an answer wrong, explain the concept instead of displaying only an error message.
+
+Do not introduce artificial competition, paid unlocking, energy systems, or restrictive lesson limits.
+
+---
+
+# 14. EXTERNAL TOOLS AND COMMUNITY
+
+Preserve the existing external Color Lab and Community links.
+
+The current Color Lab destination is:
+https://amazing-color-picker.vercel.app/
+
+The current Discord invitation is:
+https://discord.gg/XwWbEyEVX9
+
+Verify these destinations before displaying them.
+
+Do not invent new external services.
+
+External links should open safely using appropriate link attributes.
+
+Keep Contact Us accessible from the main navigation and footer.
+
+---
+
+# 15. CONTACT SYSTEM
+
+Preserve and improve the existing contact form.
+
+Fields:
+
+- Full Name.
+- Email Address.
+- Subject.
+- Message.
+
+Requirements:
+
+- Client-side validation.
+- Clear validation errors.
+- Loading state.
+- Success state.
+- Failure state.
+- Prevent duplicate submissions.
+- Accessible feedback.
+
+Preserve the existing EmailJS integration when its configuration is valid.
+
+Do not invent credentials or private API keys.
+
+Do not display a successful delivery message unless the corresponding operation actually succeeded.
+
+If an optional visitor auto-reply fails while the admin notification succeeds, communicate that accurately.
+
+---
+
+# 16. PROGRESSIVE WEB APP AND OFFLINE LEARNING
+
+Tag Web should remain installable as a Progressive Web App.
+
+Preserve and improve:
+
+- Web App Manifest.
+- Service Worker.
+- App icons.
+- Offline fallback page.
+- Cached educational resources.
+- Offline navigation.
+
+## Offline Requirements
+
+Important learning resources should be available offline.
+
+Prioritize:
+
+- Homepage.
+- Main dashboard.
+- Core HTML learning pages.
+- Core CSS learning pages.
+- JavaScript learning hub.
+- Essential JSON datasets.
+- CSS and JavaScript application files.
+- Relevant cheatsheets.
+
+Ensure cached pages have their required styles and scripts.
+
+Implement sensible cache versioning.
+
+Avoid serving obsolete content indefinitely when a newer version is available online.
+
+When an update is available, show a clear update notification and allow the user to reload safely.
+
+Do not automatically reload while the user is actively editing code or completing work.
+
+Clearly communicate which features are available offline and which need connectivity.
+
+---
+
+# 17. SUBTRACTIONS AND LEGACY CLEANUP
+
+Remove unnecessary implementation complexity without removing valuable functionality.
+
+## Remove or Consolidate
+
+1. Duplicate lesson-opening functions.
+2. Old modal implementations that conflict with the shared lesson engine.
+3. Repeated hardcoded lesson records already stored in JSON.
+4. Redundant inline event handlers where cleaner event delegation is suitable.
+5. Unused CSS files after verifying they are genuinely unused.
+6. Unused JavaScript dependencies.
+7. Broken links and invalid topic identifiers.
+8. Empty or incomplete quiz interactions.
+9. Misleading notifications.
+10. Placeholder content that appears to be a finished feature.
+
+Replace under-construction labels with the actual functioning JavaScript learning hub.
+
+Remove automatic typing sounds or make them an optional user-controlled setting. Sound must not interfere with typing or accessibility.
+
+Do not keep a fake feature simply because it existed in the previous design.
+
+## Important Preservation Rule
+
+Never delete original educational content just because its previous implementation is inefficient.
+
+Refactor the content system while retaining the actual knowledge, examples, PDFs, and learning material.
+
+---
+
+# 18. ROUTING AND DATA INTEGRITY
+
+Routing must become consistent across the entire application.
+
+Requirements:
+
+- Every lesson must have a valid identifier.
+- Every search result must lead to the correct lesson.
+- Direct lesson URLs must work.
+- Browser Back and Forward must behave correctly.
+- Missing topics must display a proper error state.
+- Links must work from both homepage and nested pages.
+- No incorrect relative asset paths.
+- No broken internal navigation.
+
+Use one centralized route resolver or equivalent architecture.
+
+Create a validation mechanism that compares topic IDs in the navigation, learning pages, and JSON datasets.
+
+Do not silently ignore missing topic data.
+
+---
+
+# 19. SECURITY, ACCESSIBILITY AND PERFORMANCE
+
+## Security
+
+- Safely render educational content.
+- Avoid injecting untrusted strings using unsafe HTML operations.
+- Sandbox live previews.
+- Validate user input.
+- Never expose private API credentials.
+- Restrict unnecessary iframe permissions.
+- Handle external navigation safely.
+
+## Accessibility
+
+Follow practical WCAG accessibility principles.
+
+Include:
+
+- Semantic HTML.
+- Proper heading hierarchy.
+- Accessible form labels.
+- Keyboard navigation.
+- Visible focus indicators.
+- Meaningful image alt text.
+- Screen-reader-friendly status messages.
+- Sufficient color contrast.
+- Reduced-motion support.
+- Accessible mobile navigation.
+
+Do not rely solely on color to communicate correct or incorrect states.
+
+## Performance
+
+- Minimize unnecessary JavaScript.
+- Load only what each page needs.
+- Avoid duplicate network requests.
+- Optimize images.
+- Use efficient CSS.
+- Lazy-load non-essential media.
+- Avoid rendering hundreds of unnecessary DOM elements at once.
+- Keep search responsive.
+- Avoid unnecessary dependencies.
+
+The website must remain responsive on lower-end devices as well as modern hardware.
+
+---
+
+# 20. SEO AND PRODUCTION READINESS
+
+Preserve and improve the existing SEO structure.
+
+Requirements:
+
+- Page-specific titles.
+- Meaningful meta descriptions.
+- Canonical URLs.
+- Open Graph metadata.
+- Twitter/X card metadata.
+- Appropriate JSON-LD schema.
+- Working sitemap.
+- Accurate robots.txt.
+- Correct favicon.
+- Correct manifest paths.
+- Proper internal links.
+
+Do not use misleading structured data or fake reviews and ratings.
+
+Keep the existing domain configuration unless explicitly instructed otherwise.
+
+Make deployment compatible with static hosting, including the existing Netlify hosting workflow.
+
+---
+
+# 21. CONTENT AND DATA QUALITY
+
+The existing source project contains substantial educational content.
+
+Use the supplied project archive as the canonical source of truth.
+
+Initial reference inventory includes:
+
+- Approximately 195 HTML learning records.
+- Approximately 260 CSS learning records.
+- 63 JavaScript learning topics.
+- Five educational PDF cheatsheets.
+
+Verify these counts against the actual provided datasets rather than blindly hardcoding them.
+
+Rules:
+
+1. Preserve existing useful records.
+2. Preserve explanations and code examples.
+3. Preserve the original topic organization.
+4. Fix invalid identifiers.
+5. Remove duplicate records only after confirming duplication.
+6. Do not generate fake educational content.
+7. Do not invent unsupported browser compatibility information.
+8. Clearly identify new content.
+9. Keep JSON schemas consistent.
+10. Make future content additions easy.
+
+---
+
+# 22. DEVELOPMENT WORKFLOW
+
+Do not immediately start replacing files without understanding the project.
+
+Follow this sequence.
+
+## Phase 1 — Source Inspection
+
+Inspect the complete supplied project.
+
+Understand:
+
+- Folder structure.
+- HTML pages.
+- CSS architecture.
+- JavaScript modules.
+- JSON datasets.
+- Assets.
+- Existing functions.
+- Navigation.
+- Dependencies.
+- PWA configuration.
+- Existing deployment setup.
+
+Create an internal dependency map.
+
+Identify what works, what is incomplete, what is redundant, and what needs improvement.
+
+## Phase 2 — Architecture Planning
+
+Design the improved architecture.
+
+Identify:
+
+- Shared components.
+- Data schemas.
+- Route structure.
+- Lesson engine.
+- Search engine.
+- Quiz engine.
+- Progress system.
+- Playground architecture.
+- Offline architecture.
+
+Do not unnecessarily complicate a static application.
+
+## Phase 3 — Implementation
+
+Implement the actual application.
+
+Do not stop after writing a development plan.
+
+Do not provide only a landing-page mockup.
+
+Build functioning pages, controls, interactions, data loading, navigation, quizzes, and editor features.
+
+## Phase 4 — Validation
+
+Test the application.
+
+Verify:
+
+- All pages load.
+- All internal links work.
+- All topic IDs resolve.
+- All JSON files load.
+- Search returns correct results.
+- Lesson pages display the correct content.
+- Code editor functions correctly.
+- Live preview works safely.
+- Copy and reset controls work.
+- Quiz answers validate correctly.
+- Progress is preserved.
+- Bookmarks work.
+- Playground controls work.
+- Mobile navigation works.
+- PWA installation is configured correctly.
+- Offline fallback works.
+- Asset paths are valid.
+
+Check browser console errors and network failures.
+
+## Phase 5 — Final Polish
+
+Inspect the visual layout on desktop and mobile.
+
+Remove visual inconsistencies.
+
+Check typography, spacing, colors, borders, hover states, focus states, and loading states.
+
+Make sure no feature looks unfinished.
+
+---
+
+# 23. FINAL ACCEPTANCE CRITERIA
+
+The project is complete only when:
+
+1. The original Tag Web identity remains recognizable.
+2. Original logo and brand assets are preserved.
+3. The main purpose remains interactive HTML, CSS, and JavaScript education.
+4. The guided navigator works.
+5. Universal search works.
+6. HTML learning content remains accessible.
+7. CSS learning content remains accessible.
+8. JavaScript has a complete functioning learning hub.
+9. The shared editor works.
+10. Live code preview works.
+11. Interactive playgrounds work.
+12. Quizzes correctly validate answers.
+13. Learning progress persists locally.
+14. Bookmarks and recently viewed lessons work.
+15. Cheatsheets remain available.
+16. Offline functionality is properly configured.
+17. Contact functionality reports accurate results.
+18. Responsive layouts work.
+19. SEO and metadata are correct.
+20. No important feature is merely decorative or a non-functional placeholder.
+
+Do not mark a feature as complete simply because its button or interface exists.
+
+A feature is complete only when its underlying behavior works correctly.
+
+---
+
+# 24. FINAL DELIVERABLES
+
+Provide:
+
+1. Complete working application source code.
+2. Clean and organized project structure.
+3. Reusable JavaScript modules.
+4. Structured educational datasets.
+5. Responsive CSS.
+6. All required assets.
+7. Working PWA configuration.
+8. Updated sitemap and robots.txt.
+9. README with setup instructions.
+10. A summary of the implemented features.
+11. A list of removed legacy components.
+12. A list of known limitations, if any.
+13. Testing results.
+
+The project must be runnable using a local HTTP development server and deployable to static hosting.
+
+Do not return isolated snippets when complete working files are required.
+
+Do not silently skip difficult features.
+
+Do not sacrifice the original educational content or branding to make implementation easier.
+
+---
+
+# THE MOST IMPORTANT INSTRUCTION
+
+**BUILD TAG WEB, NOT A GENERIC WEBSITE INSPIRED BY TAG WEB.**
+
+Preserve its identity, its educational philosophy, its original logo, its HTML/CSS/JavaScript learning ecosystem, and its interactive developer-console experience.
+
+Improve the engineering behind it.
+
+Improve how students learn.
+
+Improve how users navigate.
+
+Improve reliability and maintainability.
+
+Remove unnecessary complexity.
+
+Add functionality only when it makes the educational product genuinely better.
+
+The result should be recognizable as the next evolution of the original Tag Web:
+
+**Same Identity. Same Mission. Same Learning Purpose. A Much Better Experience.**
+
+Build it with care, technical accuracy, and attention to detail.

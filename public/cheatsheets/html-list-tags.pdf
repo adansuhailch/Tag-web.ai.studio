@@ -1,0 +1,119 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+5 0 obj
+<< /Length 2846 >>
+stream
+0.043 0.059 0.098 rg
+0 722 612 70 re f
+0.392 1.0 0.855 rg
+0 720 612 2 re f
+BT
+/F2 18 Tf 0.392 1.0 0.855 rg 42 758 Td (Tag Web — HTML Lists & Navigation Cheatsheet) Tj
+/F1 10 Tf 0.580 0.639 0.722 rg 0 -18 Td (Ordered, unordered, description lists, and menu structures | Page 1 of 1) Tj
+ET
+BT
+/F2 10 Tf 0.118 0.161 0.231 rg 42 690 Td (Element / Syntax) Tj
+170 0 Td (Purpose & Usage) Tj
+ET
+0.80 0.84 0.89 RG 0.8 w 42 683 m 570 683 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 664 Td (<ul>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Unordered \(bulleted\) list of items where order is flexible) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 652 Td (<ul><li>HTML</li><li>CSS</li></ul>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 645 m 570 645 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 631 Td (<ol>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Ordered \(numbered\) list with type, start, and reversed) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 619 Td (<ol start="1"><li>Step 1</li></ol>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 612 m 570 612 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 598 Td (<li>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (List item inside ul, ol, or menu) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 586 Td (<li>Learn Semantic HTML</li>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 579 m 570 579 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 565 Td (<dl>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Description list pairing terms with definitions) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 553 Td (<dl><dt>HTML</dt><dd>Markup</dd></dl>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 546 m 570 546 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 532 Td (<dt>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Term or name inside a description list) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 520 Td (<dt>Flexbox</dt>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 513 m 570 513 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 499 Td (<dd>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Description or definition corresponding to the preceding dt) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 487 Td (<dd>One-dimensional CSS layout model.</dd>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 480 m 570 480 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 466 Td (<menu>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Semantic toolbar or list of interactive commands) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 454 Td (<menu><li><button>Save</button></li></menu>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 447 m 570 447 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 433 Td (Nested Lists) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Place a child ul/ol inside an li for multi-level outlines) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 421 Td (<li>CSS<ul><li>Flexbox</li></ul></li>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 414 m 570 414 l S
+BT
+/F1 8.5 Tf 0.45 0.50 0.58 rg 42 28 Td (Tag Web \(https://tag-web.is-cool.dev/\) | Created by Hafiz Muhammad Adan | Free Educational Resource) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000222 00000 n 
+0000000279 00000 n 
+0000003177 00000 n 
+0000003323 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+3372
+%%EOF

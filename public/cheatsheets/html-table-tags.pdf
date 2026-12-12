@@ -1,0 +1,135 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+5 0 obj
+<< /Length 3414 >>
+stream
+0.043 0.059 0.098 rg
+0 722 612 70 re f
+0.392 1.0 0.855 rg
+0 720 612 2 re f
+BT
+/F2 18 Tf 0.392 1.0 0.855 rg 42 758 Td (Tag Web — HTML Tables Cheatsheet) Tj
+/F1 10 Tf 0.580 0.639 0.722 rg 0 -18 Td (Structured tabular data, headers, captions, and row/column spanning | Page 1 of 1) Tj
+ET
+BT
+/F2 10 Tf 0.118 0.161 0.231 rg 42 690 Td (Element / Syntax) Tj
+170 0 Td (Purpose & Usage) Tj
+ET
+0.80 0.84 0.89 RG 0.8 w 42 683 m 570 683 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 664 Td (<table>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Root container for two-dimensional tabular data) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 652 Td (<table>...</table>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 645 m 570 645 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 631 Td (<caption>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Accessible title or summary placed right inside <table>) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 619 Td (<caption>Monthly Schedule</caption>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 612 m 570 612 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 598 Td (<thead>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Groups header rows of a table for semantics and scrolling) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 586 Td (<thead><tr><th>Name</th></tr></thead>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 579 m 570 579 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 565 Td (<tbody>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Groups the main data rows of a table) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 553 Td (<tbody><tr><td>HTML</td></tr></tbody>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 546 m 570 546 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 532 Td (<tfoot>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Groups summary or footer rows \(totals, averages\)) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 520 Td (<tfoot><tr><td>Total: 10</td></tr></tfoot>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 513 m 570 513 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 499 Td (<tr>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Defines a single horizontal table row) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 487 Td (<tr><td>Cell 1</td><td>Cell 2</td></tr>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 480 m 570 480 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 466 Td (<th>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Header cell with scope="col" or scope="row" for accessibility) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 454 Td (<th scope="col">Tag</th>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 447 m 570 447 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 433 Td (<td>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Standard data cell inside a table row) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 421 Td (<td>&lt;div&gt;</td>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 414 m 570 414 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 400 Td (colspan / rowspan) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Attributes allowing cells to span multiple columns or rows) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 388 Td (<td colspan="2">Full Width</td>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 381 m 570 381 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 367 Td (<colgroup> / <col>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Applies styling or properties to entire table columns) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 355 Td (<colgroup><col span="2"></colgroup>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 348 m 570 348 l S
+BT
+/F1 8.5 Tf 0.45 0.50 0.58 rg 42 28 Td (Tag Web \(https://tag-web.is-cool.dev/\) | Created by Hafiz Muhammad Adan | Free Educational Resource) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000222 00000 n 
+0000000279 00000 n 
+0000003745 00000 n 
+0000003891 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+3940
+%%EOF

@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+:root {
+  --bg-main: #010409;
+  --bg-nav: #0b0f19;
+  --bg-section: #0d1117;
+  --bg-card: #0d1326;
+  --text-main: #f8fafc;
+  --text-secondary: #94a3b8;
+  --accent-cyan: #64ffda;
+  --accent-html: #e34c26;
+  --accent-css: #264de4;
+  --accent-css-text: #60a5fa;
+  --accent-js: #f7df1e;
+  --accent-indigo: #6366f1;
+  --border-subtle: #1e293b;
+  --shadow-hard: 0 4px 0 #0b0f19, 0 8px 24px rgba(0, 0, 0, 0.45);
+  --radius-card: 12px;
+  --radius-control: 8px;
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, kbd, samp, .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-cyan);
+    outline-offset: 2px;
+  }
+}
+
+/* Technical cyber grid backdrop */
+.bg-cyber-grid {
+  background-color: var(--bg-main);
+  background-image:
+    linear-gradient(to right, rgba(30, 41, 59, 0.35) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 41, 59, 0.35) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.card-surface {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+}
+
+.card-hard-shadow {
+  box-shadow: 4px 4px 0 0 #0b1224;
+}
+
+/* Custom subtle scrollbars for dark console */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-main);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

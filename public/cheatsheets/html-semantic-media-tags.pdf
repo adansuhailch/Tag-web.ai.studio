@@ -1,0 +1,167 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+5 0 obj
+<< /Length 4749 >>
+stream
+0.043 0.059 0.098 rg
+0 722 612 70 re f
+0.392 1.0 0.855 rg
+0 720 612 2 re f
+BT
+/F2 18 Tf 0.392 1.0 0.855 rg 42 758 Td (Tag Web — HTML5 Semantic & Media Cheatsheet) Tj
+/F1 10 Tf 0.580 0.639 0.722 rg 0 -18 Td (Landmarks, accessible structure, images, audio, video, and graphics | Page 1 of 1) Tj
+ET
+BT
+/F2 10 Tf 0.118 0.161 0.231 rg 42 690 Td (Element / Syntax) Tj
+170 0 Td (Purpose & Usage) Tj
+ET
+0.80 0.84 0.89 RG 0.8 w 42 683 m 570 683 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 664 Td (<header>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Introductory content or navigation at top of page/section) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 652 Td (<header><nav>...</nav></header>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 645 m 570 645 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 631 Td (<nav>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Major navigation links section for site or page) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 619 Td (<nav aria-label="Main">...</nav>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 612 m 570 612 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 598 Td (<main>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Dominant unique content of the document body \(one per page\)) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 586 Td (<main><h1>Dashboard</h1></main>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 579 m 570 579 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 565 Td (<article>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Self-contained composition \(blog post, lesson, card\)) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 553 Td (<article><h2>CSS Grid</h2></article>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 546 m 570 546 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 532 Td (<section>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Thematic grouping of content, usually with a heading) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 520 Td (<section><h2>Features</h2></section>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 513 m 570 513 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 499 Td (<aside>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Tangentially related sidebar, callout, or glossary) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 487 Td (<aside>Related Links</aside>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 480 m 570 480 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 466 Td (<footer>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Footer for nearest section or page \(copyright, links\)) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 454 Td (<footer>© 2026 Tag Web</footer>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 447 m 570 447 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 433 Td (<figure> / <figcaption>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Self-contained media/code block with an optional caption) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 421 Td (<figure><img ...><figcaption>Diagram</figcaption></figure>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 414 m 570 414 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 400 Td (<img>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Embeds an image with mandatory descriptive alt text) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 388 Td (<img src="logo.svg" alt="Tag Web">) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 381 m 570 381 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 367 Td (<picture> / <source>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Responsive art-direction and modern image formats) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 355 Td (<picture><source srcset="a.webp"><img src="a.png" alt=""></picture) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 348 m 570 348 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 334 Td (<video>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Embeds video playback with controls and fallback tracks) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 322 Td (<video controls src="demo.mp4"></video>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 315 m 570 315 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 301 Td (<audio>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Embeds sound playback with native browser controls) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 289 Td (<audio controls src="clip.mp3"></audio>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 282 m 570 282 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 268 Td (<details> / <summary>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Native accessible disclosure accordion without JavaScript) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 256 Td (<details><summary>Hint</summary>Answer</details>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 249 m 570 249 l S
+BT
+/F3 9.5 Tf 0.89 0.298 0.149 rg 42 235 Td (<dialog>) Tj
+/F1 9.5 Tf 0.10 0.13 0.18 rg 170 0 Td (Native modal or non-modal dialog element with showModal\(\)) Tj
+ET
+BT
+/F3 8.5 Tf 0.30 0.36 0.45 rg 212 223 Td (<dialog open>Saved locally</dialog>) Tj
+ET
+0.91 0.93 0.96 RG 0.5 w 42 216 m 570 216 l S
+BT
+/F1 8.5 Tf 0.45 0.50 0.58 rg 42 28 Td (Tag Web \(https://tag-web.is-cool.dev/\) | Created by Hafiz Muhammad Adan | Free Educational Resource) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000222 00000 n 
+0000000279 00000 n 
+0000005080 00000 n 
+0000005226 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+5275
+%%EOF

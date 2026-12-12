@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Offline — Tag Web</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: #010409;
+        color: #f8fafc;
+        font-family: system-ui, -apple-system, sans-serif;
+        padding: 24px;
+      }
+      .card {
+        max-width: 480px;
+        background: #0d1326;
+        border: 1px solid #1e293b;
+        border-radius: 12px;
+        padding: 28px;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: 1.5rem;
+        color: #64ffda;
+      }
+      p {
+        margin: 0 0 18px;
+        color: #94a3b8;
+        line-height: 1.6;
+      }
+      button {
+        background: #64ffda;
+        color: #010409;
+        border: none;
+        border-radius: 8px;
+        padding: 10px 18px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h1>You are currently offline</h1>
+      <p>
+        Tag Web lessons, interactive quizzes, code editor, and saved progress remain available offline once cached. External links, contact submission, and font downloads require an active internet connection.
+      </p>
+      <button onclick="window.location.href='/'">Return to Tag Web</button>
+    </main>
+  </body>
+</html>
