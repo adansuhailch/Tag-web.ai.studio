@@ -138,7 +138,7 @@ export const QuizzesPage: React.FC<QuizzesPageProps> = ({
   // ==================== VIEW 1: SETUP ====================
   if (!sessionQuestions) {
     return (
-      <div className="mx-auto max-w-[1000px] px-4 py-8 sm:px-6">
+      <div className="quiz-page quiz-page--setup mx-auto max-w-[1000px] px-4 py-8 sm:px-6">
         <div className="border-b border-[#1e293b] pb-6">
           <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#64ffda]">
             Unified Assessment &amp; Practice Engine
@@ -313,7 +313,7 @@ export const QuizzesPage: React.FC<QuizzesPageProps> = ({
     const pct = total > 0 ? Math.round((correctCount / total) * 100) : 0;
 
     return (
-      <div className="mx-auto max-w-[900px] px-4 py-8 sm:px-6">
+      <div className="quiz-page quiz-page--active mx-auto max-w-[900px] px-4 py-8 sm:px-6">
         <div className="card-surface p-6 sm:p-8">
           <p className="font-mono text-xs uppercase text-[#64ffda]">
             {mode === 'practice' ? 'Practice Complete' : 'Quiz Report'}
@@ -391,7 +391,7 @@ export const QuizzesPage: React.FC<QuizzesPageProps> = ({
   const runningIncorrect = answers.filter((a) => !a.isCorrect).length;
 
   return (
-    <div className="mx-auto max-w-[820px] px-4 py-8 sm:px-6">
+    <div className="quiz-page quiz-page--results mx-auto max-w-[820px] px-4 py-8 sm:px-6">
       <div className="flex flex-wrap items-center justify-between gap-3 text-xs text-[#94a3b8] tabular-nums">
         <span>
           Question {currentIndex + 1} of {sessionQuestions.length} · {currentQ.categoryName} ·{' '}
