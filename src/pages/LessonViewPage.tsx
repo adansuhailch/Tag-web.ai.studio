@@ -99,7 +99,7 @@ export const LessonViewPage: React.FC<LessonViewPageProps> = ({ lessonId, naviga
 
   if (!lesson) {
     return (
-      <div className="mx-auto max-w-3xl px-4 py-16 text-center">
+      <div className="lesson-empty-state mx-auto max-w-3xl px-4 py-16 text-center">
         <h1 className="font-display text-2xl font-bold text-[#f8fafc]">Lesson Not Found</h1>
         <p className="mt-2 text-sm text-[#94a3b8]">
           The requested topic ID (&ldquo;{lessonId}&rdquo;) does not exist in the curriculum.
@@ -157,7 +157,7 @@ export const LessonViewPage: React.FC<LessonViewPageProps> = ({ lessonId, naviga
   };
 
   return (
-    <div className="mx-auto max-w-[1280px] px-4 py-6 sm:px-6">
+    <div className="lesson-page mx-auto max-w-[1280px] px-4 py-6 sm:px-6">
       {/* Breadcrumb Navigation */}
       <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-xs text-[#94a3b8]">
         <a
