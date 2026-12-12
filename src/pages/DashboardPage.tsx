@@ -27,7 +27,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ navigate, onOpenSe
   const integrity = useMemo(() => validateCurriculumIntegrity(), []);
 
   return (
-    <div className="mx-auto max-w-[1280px] px-4 py-8 sm:px-6">
+    <div className="dashboard-page mx-auto max-w-[1280px] px-4 py-8 sm:px-6">
       {/* Header + Universal Search Bar */}
       <div className="flex flex-col justify-between gap-6 border-b border-[#1e293b] pb-8 lg:flex-row lg:items-end">
         <div>
@@ -100,7 +100,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ navigate, onOpenSe
           <button
             type="button"
             onClick={() => navigate('/html')}
-            className="card-surface flex flex-col justify-between border-[#e34c26]/40 p-6 text-left transition-colors hover:border-[#e34c26]"
+            className="card-surface hub-card hub-card--html flex flex-col justify-between border-[#e34c26]/40 p-6 text-left transition-colors hover:border-[#e34c26]"
           >
             <div>
               <div className="flex items-center justify-between">
@@ -122,7 +122,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ navigate, onOpenSe
           <button
             type="button"
             onClick={() => navigate('/css')}
-            className="card-surface flex flex-col justify-between border-[#264de4]/50 p-6 text-left transition-colors hover:border-[#60a5fa]"
+            className="card-surface hub-card hub-card--css flex flex-col justify-between border-[#264de4]/50 p-6 text-left transition-colors hover:border-[#60a5fa]"
           >
             <div>
               <div className="flex items-center justify-between">
@@ -144,7 +144,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ navigate, onOpenSe
           <button
             type="button"
             onClick={() => navigate('/javascript')}
-            className="card-surface flex flex-col justify-between border-[#f7df1e]/40 p-6 text-left transition-colors hover:border-[#f7df1e]"
+            className="card-surface hub-card hub-card--js flex flex-col justify-between border-[#f7df1e]/40 p-6 text-left transition-colors hover:border-[#f7df1e]"
           >
             <div>
               <div className="flex items-center justify-between">
