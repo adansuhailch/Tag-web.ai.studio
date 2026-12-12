@@ -23,7 +23,7 @@ export const Footer: React.FC<FooterProps> = ({ navigate }) => {
   );
 
   return (
-    <footer className="mt-20 border-t border-[#1e293b] bg-[#0b0f19]">
+    <footer className="site-footer mt-20 border-t border-[#1e293b] bg-[#0b0f19]">
       <div className="mx-auto max-w-[1280px] px-4 py-12 sm:px-6">
         <div className="grid gap-10 md:grid-cols-4">
           <div className="md:col-span-1">
