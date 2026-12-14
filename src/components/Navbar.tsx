@@ -1,4 +1,5 @@
-import React, { useState } from 'react';
+import { useRef, useState } from 'react';
+import BrandWebReveal from './BrandWebReveal';
 import { Download, ExternalLink, Menu, Search, X } from 'lucide-react';
 import { usePWAInstall } from '../utils/pwa';
 import { AppRoute } from '../utils/router';
@@ -29,6 +30,27 @@ export const Navbar: React.FC<NavbarProps> = ({ route, navigate, onOpenSearch })
     route.page === 'paths' ||
     route.page === 'learning-space';
 
+  const [brandRevealActive, setBrandRevealActive] = useState(false);
+  const [brandRevealOrigin, setBrandRevealOrigin] = useState({ x: 0, y: 0 });
+  const brandRevealLock = useRef(false);
+
+  const launchBrandReveal = (element: HTMLElement) => {
+    if (brandRevealLock.current) return;
+
+    brandRevealLock.current = true;
+    const rect = element.getBoundingClientRect();
+    setBrandRevealOrigin({
+      x: rect.left + rect.width / 2,
+      y: rect.top + rect.height / 2,
+    });
+    setBrandRevealActive(true);
+  };
+
+  const finishBrandReveal = () => {
+    brandRevealLock.current = false;
+    setBrandRevealActive(false);
+  };
+
   return (
     <>
       <header className="site-header sticky top-0 z-40 border-b border-[#1e293b] bg-[#0b0f19]/95">
@@ -36,8 +58,11 @@ export const Navbar: React.FC<NavbarProps> = ({ route, navigate, onOpenSearch })
           {/* Zone 1: Brand Mark + Wordmark (single line, no pills or subtext) */}
           <a
             href="/"
-            onClick={(e) => {
-              e.preventDefault();
+            onPointerEnter={(event) => launchBrandReveal(event.currentTarget)}
+            onFocus={(event) => launchBrandReveal(event.currentTarget)}
+            onClick={(event) => {
+              event.preventDefault();
+              launchBrandReveal(event.currentTarget);
               handleNav('/');
             }}
             className="brand-link flex shrink-0 items-center gap-2.5 whitespace-nowrap text-lg font-bold tracking-tight text-[#f8fafc] transition-opacity hover:opacity-90"
@@ -47,7 +72,7 @@ export const Navbar: React.FC<NavbarProps> = ({ route, navigate, onOpenSearch })
               alt="Tag Web Logo"
               width={32}
               height={32}
-              className="h-8 w-8 shrink-0"
+              className="h-8 w-8 shrink-0 logo-img"
             />
             <span className="font-display">Tag Web</span>
           </a>
@@ -60,9 +85,8 @@ export const Navbar: React.FC<NavbarProps> = ({ route, navigate, onOpenSearch })
                 e.preventDefault();
                 handleNav('/dashboard');
               }}
-              className={`whitespace-nowrap shrink-0 text-sm font-medium transition-colors underline-offset-4 hover:underline ${
-                isDashboardActive ? 'text-[#64ffda] underline' : 'text-[#94a3b8] hover:text-[#f8fafc]'
-              }`}
+              className={`whitespace-nowrap shrink-0 text-sm font-medium transition-colors underline-offset-4 hover:underline ${isDashboardActive ? 'text-[#64ffda] underline' : 'text-[#94a3b8] hover:text-[#f8fafc]'
+                }`}
             >
               Start Learning
             </a>
@@ -90,9 +114,8 @@ export const Navbar: React.FC<NavbarProps> = ({ route, navigate, onOpenSearch })
                 e.preventDefault();
                 handleNav('/contact');
               }}
-              className={`whitespace-nowrap shrink-0 text-sm font-medium transition-colors underline-offset-4 hover:underline ${
-                route.page === 'contact' ? 'text-[#64ffda] underline' : 'text-[#94a3b8] hover:text-[#f8fafc]'
-              }`}
+              className={`whitespace-nowrap shrink-0 text-sm font-medium transition-colors underline-offset-4 hover:underline ${route.page === 'contact' ? 'text-[#64ffda] underline' : 'text-[#94a3b8] hover:text-[#f8fafc]'
+                }`}
             >
               Contact Us
             </a>
@@ -245,6 +268,12 @@ export const Navbar: React.FC<NavbarProps> = ({ route, navigate, onOpenSearch })
           </nav>
         )}
       </header>
+      {brandRevealActive && (
+        <BrandWebReveal
+          origin={brandRevealOrigin}
+          onComplete={finishBrandReveal}
+        />
+      )}
 
       {/* iOS Safari Install Guide Modal */}
       {showIOSModal && (

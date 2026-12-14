@@ -75,10 +75,10 @@ export const ContactPage: React.FC = () => {
           template_id: emailJsTemplate,
           user_id: emailJsPublicKey,
           template_params: {
-            from_name: fullName.trim(),
-            from_email: email.trim(),
-            subject: subject.trim(),
+            fullName: fullName.trim(),
+            email: email.trim(),
             message: message.trim(),
+            subject: subject.trim(),
           },
         }),
       });
@@ -88,21 +88,50 @@ export const ContactPage: React.FC = () => {
       }
 
       if (emailJsAutoReplyTemplate) {
-        const autoRes = await fetch('https://api.emailjs.com/api/v1.0/email/send', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            service_id: emailJsService,
-            template_id: emailJsAutoReplyTemplate,
-            user_id: emailJsPublicKey,
-            template_params: {
-              to_name: fullName.trim(),
-              to_email: email.trim(),
-              subject: subject.trim(),
-            },
-          }),
-        });
+        // Wait before sending the second request
+        await new Promise(resolve => setTimeout(resolve, 1100));
 
+        const autoRes = await fetch(
+          'https://api.emailjs.com/api/v1.0/email/send',
+          {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+              service_id: emailJsService,
+              template_id: emailJsAutoReplyTemplate,
+              user_id: emailJsPublicKey,
+              template_params: {
+                fullName: fullName.trim(),
+                email: email.trim(),
+                message: message.trim(),
+                subject: subject.trim(),
+              },
+            }),
+          }
+        );
+
+        // Read the actual EmailJS response
+        const autoText = await autoRes.text();
+
+        console.log('Auto Reply HTTP Status:', autoRes.status);
+        console.log('Auto Reply Response:', autoText);
+
+        if (!autoRes.ok) {
+          console.error('Auto Reply Failed:', autoText);
+
+          setStatusMessage({
+            kind: 'warning',
+            text: 'Your message was delivered to Hafiz Muhammad Adan, but the optional confirmation auto-reply email could not be sent.',
+          });
+
+          setFullName('');
+          setEmail('');
+          setSubject('');
+          setMessage('');
+          return;
+        }
         if (!autoRes.ok) {
           setStatusMessage({
             kind: 'warning',
@@ -153,14 +182,19 @@ export const ContactPage: React.FC = () => {
 
   return (
     <div className="mx-auto max-w-[780px] px-4 py-8 sm:px-6">
-      <div className="border-b border-[#1e293b] pb-6">
-        <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#64ffda]">
+      <div>
+        <h1 className="inline-block text-[#d7dbde] font-black text-4xl md:text-6xl uppercase tracking-wide px-6 py-3 border-4 border-black shadow-[6px_6px_0px_0px_rgba(0,0,0,1)]">
           Get in Touch
-        </p>
-        <h1 className="mt-1 font-display text-3xl font-extrabold text-[#f8fafc]">Contact Us</h1>
-        <p className="mt-2 text-sm text-[#94a3b8]">
+        </h1>
+        <h1 className="mt-3 text-[2rem] font-black text-[#f8fafc] uppercase tracking-tight [text-shadow:3px_3px_0px_#2dd4bf]">
+          Contact Us
+        </h1>
+        <p className="mt-2 text-sm text-[#a5b2c4]">
           Have feedback, found a bug in a lesson, or want to suggest a topic? Reach out to creator Hafiz Muhammad Adan at{' '}
-          <a href="mailto:adansuhailch@gmail.com" className="text-[#64ffda] hover:underline">
+          <a
+            href="mailto:adansuhailch@gmail.com"
+            className="inline-block font-extrabold tracking-tight text-[#64ffda] transition-all duration-200 hover:text-white hover:-translate-y-0.5 hover:drop-shadow-[3px_3px_0px_#1e293b]"
+          >
             adansuhailch@gmail.com
           </a>
           .
@@ -257,13 +291,12 @@ export const ContactPage: React.FC = () => {
         {statusMessage && (
           <div
             role="status"
-            className={`rounded-lg border p-3.5 text-xs ${
-              statusMessage.kind === 'success'
-                ? 'border-[#64ffda]/50 bg-[#64ffda]/10 text-[#64ffda]'
-                : statusMessage.kind === 'warning'
+            className={`rounded-lg border p-3.5 text-xs ${statusMessage.kind === 'success'
+              ? 'border-[#64ffda]/50 bg-[#64ffda]/10 text-[#64ffda]'
+              : statusMessage.kind === 'warning'
                 ? 'border-amber-400/50 bg-amber-400/10 text-amber-200'
                 : 'border-red-400/50 bg-red-400/10 text-red-300'
-            }`}
+              }`}
           >
             {statusMessage.text}
           </div>
