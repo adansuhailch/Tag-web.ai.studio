@@ -29,7 +29,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ navigate, onOpenSe
   return (
     <div className="dashboard-page mx-auto max-w-[1280px] px-4 py-8 sm:px-6">
       {/* Header + Universal Search Bar */}
-      <div className="flex flex-col justify-between gap-6 border-b border-[#1e293b] pb-8 lg:flex-row lg:items-end">
+      <div className="flex flex-col justify-between gap-6 pb-8 lg:flex-row lg:items-end">
         <div>
           <h1 className="font-display text-3xl font-extrabold text-[#f8fafc]">
             Main Learning Dashboard

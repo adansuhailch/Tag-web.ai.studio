@@ -197,7 +197,7 @@ export const LessonViewPage: React.FC<LessonViewPageProps> = ({ lessonId, naviga
       </nav>
 
       {/* Lesson Title & Action Header */}
-      <header className="mt-4 flex flex-col justify-between gap-4 border-b border-[#1e293b] pb-6 lg:flex-row lg:items-end">
+      <header className="mt-4 flex flex-col justify-between gap-4 border-b pb-6 lg:flex-row lg:items-end">
         <div>
           <div className="flex flex-wrap items-center gap-2 text-xs text-[#94a3b8]">
             <span className={`font-mono font-semibold ${techColor}`}>{techLabel}</span>
@@ -591,7 +591,7 @@ export const LessonViewPage: React.FC<LessonViewPageProps> = ({ lessonId, naviga
 
       {/* Related Lessons + Prev/Next Navigation */}
       {relatedLessons.length > 0 && (
-        <section aria-label="Related Topics" className="mt-10 border-t border-[#1e293b] pt-6">
+        <section aria-label="Related Topics" className="mt-10 border-t pt-6">
           <h2 className="font-display text-base font-bold text-[#f8fafc]">Related Topics</h2>
           <div className="mt-3 flex flex-wrap gap-2.5">
             {relatedLessons.map((rel) => (
@@ -610,7 +610,7 @@ export const LessonViewPage: React.FC<LessonViewPageProps> = ({ lessonId, naviga
 
       <nav
         aria-label="Lesson Sequence Navigation"
-        className="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-[#1e293b] pt-6"
+        className="mt-8 flex flex-wrap items-center justify-between gap-3 pt-6"
       >
         {adjacent.prev ? (
           <button

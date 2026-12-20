@@ -139,7 +139,7 @@ export const QuizzesPage: React.FC<QuizzesPageProps> = ({
   if (!sessionQuestions) {
     return (
       <div className="quiz-page quiz-page--setup mx-auto max-w-[1000px] px-4 py-8 sm:px-6">
-        <div className="border-b border-[#1e293b] pb-6">
+        <div className="pb-6">
           <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#64ffda]">
             Unified Assessment &amp; Practice Engine
           </p>
@@ -286,7 +286,7 @@ export const QuizzesPage: React.FC<QuizzesPageProps> = ({
             </div>
           </div>
 
-          <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[#1e293b] pt-5">
+          <div className="flex flex-wrap items-center justify-between gap-4 pt-5">
             <p className="text-xs text-[#94a3b8] tabular-nums">
               {matchingQuestions.length} matching verified questions available
             </p>

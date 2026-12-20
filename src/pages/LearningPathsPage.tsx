@@ -14,7 +14,7 @@ export const LearningPathsPage: React.FC<LearningPathsPageProps> = ({ navigate }
 
   return (
     <div className="mx-auto max-w-[1280px] px-4 py-8 sm:px-6">
-      <div className="border-b border-[#1e293b] pb-6">
+      <div className="pb-6">
         <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#64ffda]">
           Structured Beginner-to-Intermediate Pathways
         </p>
@@ -40,7 +40,7 @@ export const LearningPathsPage: React.FC<LearningPathsPageProps> = ({ navigate }
 
           return (
             <section key={path.id} className="card-surface p-6">
-              <div className="flex flex-col justify-between gap-4 border-b border-[#1e293b] pb-4 sm:flex-row sm:items-center">
+              <div className="flex flex-col justify-between gap-4 pb-4 sm:flex-row sm:items-center">
                 <div>
                   <h2 className={`font-display text-xl font-bold ${accent}`}>{path.title}</h2>
                   <p className="mt-1 text-sm text-[#94a3b8]">{path.description}</p>

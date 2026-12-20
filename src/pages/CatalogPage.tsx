@@ -79,7 +79,7 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({
   return (
     <div className={`catalog-page catalog-page--${tech} mx-auto max-w-[1280px] px-4 py-8 sm:px-6`}>
       {/* Header */}
-      <div className="flex flex-col justify-between gap-4 border-b border-[#1e293b] pb-6 md:flex-row md:items-end">
+      <div className="flex flex-col justify-between gap-4 pb-6 md:flex-row md:items-end">
         <div>
           <p className={`font-mono text-xs font-semibold uppercase tracking-wider ${accentText}`}>
             {categories.length} Categories · {allTechLessons.length} Topics
@@ -298,7 +298,7 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({
                   </button>
                 </div>
 
-                <div className="mt-4 flex items-center justify-between border-t border-[#1e293b] pt-3">
+                <div className="mt-4 flex items-center justify-between pt-3">
                   <button
                     type="button"
                     onClick={() => navigate(buildLessonUrl(lesson.tech, lesson.id))}

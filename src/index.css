@@ -207,8 +207,7 @@ kbd {
 }
 
 .brand-link:hover .logo-img {
-  transform: scale(1.08);
-  filter: drop-shadow(0 0 7px rgba(100, 255, 218, 0.35));
+  transform: scale(2.2);
 }
 
 .site-footer {
@@ -222,23 +221,11 @@ kbd {
 }
 
 /* Homepage: asymmetric console hero, strong inventory panel, focused cards. */
-.gateway-shell {
-  border-width: 2px;
-  border-color: var(--border-strong);
-  box-shadow: 8px 8px 0 var(--accent-cyan);
-  background: var(--bg-section);
-}
 
 .console-titlebar {
   min-height: 44px;
   border-bottom: 2px solid var(--border-strong) !important;
   background: #111b25 !important;
-}
-
-.gateway-layout {
-  background:
-    linear-gradient(120deg, rgba(100, 255, 218, 0.045), transparent 45%),
-    var(--bg-section);
 }
 
 .gateway-title {

@@ -103,7 +103,7 @@ export const Footer: React.FC<FooterProps> = ({ navigate }) => {
           </div>
         </div>
 
-        <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-[#1e293b] pt-6 text-xs text-[#94a3b8] sm:flex-row sm:items-center">
+        <div className="mt-10 flex flex-col items-start justify-between gap-3  pt-6 text-[1.3rem] text-[#94a3b8] sm:flex-row sm:items-center">
           <p>© {new Date().getFullYear()} Tag Web · Created by Hafiz Muhammad Adan</p>
           <p>100% Free · No Account Required · Offline Ready</p>
         </div>

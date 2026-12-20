@@ -1,4 +1,5 @@
 import React, { useRef, useState } from 'react';
+import HoldButton from '../components/HoldButton';
 import {
   ArrowRight,
   Bookmark,
@@ -66,7 +67,7 @@ export const LearningSpacePage: React.FC<LearningSpacePageProps> = ({ navigate }
 
   return (
     <div className="learning-space-page mx-auto max-w-[1280px] px-4 py-8 sm:px-6">
-      <div className="flex flex-col justify-between gap-4 border-b border-[#1e293b] pb-6 md:flex-row md:items-end">
+      <div className="flex flex-col justify-between gap-4 pb-6 md:flex-row md:items-end">
         <div>
           <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#64ffda]">
             Account-Free Browser Storage
@@ -105,25 +106,38 @@ export const LearningSpacePage: React.FC<LearningSpacePageProps> = ({ navigate }
             className="hidden"
           />
 
-          <button
+          {/* <button
             type="button"
             onClick={() => setConfirmReset(true)}
             className="inline-flex items-center gap-1.5 rounded-lg border border-red-500/40 bg-[#0d1326] px-3.5 py-2 text-xs font-semibold text-red-300 hover:border-red-400"
           >
             <Trash2 className="h-3.5 w-3.5" />
             <span>Reset Progress</span>
-          </button>
+          </button> */}
+          <HoldButton
+            doneLabel="Reset"
+            backgroundColor="#0d1326"
+            fillColor="#dc3745"
+            textColor="#fca5a5"
+            fillTextColor="#ffffff"
+            size="md"
+            radius={8}
+            holdTime={1500}
+            onTap={() => {}}
+            onHold={() => setConfirmReset(true)}
+          >
+            Reset Progress
+          </HoldButton>
         </div>
       </div>
 
       {importStatus && (
         <div
           role="status"
-          className={`mt-4 rounded-lg border px-4 py-3 text-xs ${
-            importStatus.type === 'ok'
-              ? 'border-[#64ffda]/50 bg-[#64ffda]/10 text-[#64ffda]'
-              : 'border-red-400/50 bg-red-400/10 text-red-300'
-          }`}
+          className={`mt-4 rounded-lg border px-4 py-3 text-xs ${importStatus.type === 'ok'
+            ? 'border-[#64ffda]/50 bg-[#64ffda]/10 text-[#64ffda]'
+            : 'border-red-400/50 bg-red-400/10 text-red-300'
+            }`}
         >
           {importStatus.text}
         </div>
@@ -181,7 +195,7 @@ export const LearningSpacePage: React.FC<LearningSpacePageProps> = ({ navigate }
       {/* Bookmarks & Recently Viewed */}
       <div className="mt-8 grid gap-6 lg:grid-cols-2">
         <section className="card-surface p-5">
-          <div className="flex items-center gap-2 border-b border-[#1e293b] pb-3">
+          <div className="flex items-center gap-2 pb-3">
             <Bookmark className="h-4 w-4 text-[#6366f1]" aria-hidden="true" />
             <h2 className="font-display text-base font-bold text-[#f8fafc]">Bookmarked Topics</h2>
           </div>
@@ -224,7 +238,7 @@ export const LearningSpacePage: React.FC<LearningSpacePageProps> = ({ navigate }
         </section>
 
         <section className="card-surface p-5">
-          <div className="flex items-center gap-2 border-b border-[#1e293b] pb-3">
+          <div className="flex items-center gap-2 pb-3">
             <Clock className="h-4 w-4 text-[#64ffda]" aria-hidden="true" />
             <h2 className="font-display text-base font-bold text-[#f8fafc]">Recently Viewed</h2>
           </div>
@@ -260,7 +274,7 @@ export const LearningSpacePage: React.FC<LearningSpacePageProps> = ({ navigate }
       {/* Personal Notes & Completed Lessons */}
       <div className="mt-6 grid gap-6 lg:grid-cols-2">
         <section className="card-surface p-5">
-          <div className="flex items-center gap-2 border-b border-[#1e293b] pb-3">
+          <div className="flex items-center gap-2 pb-3">
             <FileText className="h-4 w-4 text-[#f7df1e]" aria-hidden="true" />
             <h2 className="font-display text-base font-bold text-[#f8fafc]">Saved Study Notes</h2>
           </div>
@@ -303,7 +317,7 @@ export const LearningSpacePage: React.FC<LearningSpacePageProps> = ({ navigate }
         </section>
 
         <section className="card-surface p-5">
-          <div className="flex items-center gap-2 border-b border-[#1e293b] pb-3">
+          <div className="flex items-center gap-2 pb-3">
             <CheckCircle2 className="h-4 w-4 text-[#64ffda]" aria-hidden="true" />
             <h2 className="font-display text-base font-bold text-[#f8fafc]">Completed Lessons</h2>
           </div>

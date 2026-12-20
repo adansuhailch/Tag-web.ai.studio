@@ -100,20 +100,7 @@ export const HomeGateway: React.FC<HomeGatewayProps> = ({ navigate, onOpenSearch
   return (
     <div className="mx-auto max-w-[1280px] px-4 py-8 sm:px-6 lg:py-12">
       {/* Developer Console Gateway Hero */}
-      <section aria-labelledby="gateway-title" className="card-surface card-hard-shadow gateway-shell overflow-hidden">
-        {/* Console Window Header */}
-        <div className="console-titlebar flex items-center justify-between border-b border-[#1e293b] bg-[#0b0f19] px-4 py-2.5">
-          <div className="flex items-center gap-2 text-xs text-[#94a3b8]">
-            <Terminal className="h-4 w-4 text-[#64ffda]" aria-hidden="true" />
-            <span className="font-mono font-medium text-[#f8fafc]">tag-web / workspace</span>
-          </div>
-          <div className="flex items-center gap-4 text-xs text-[#94a3b8] tabular-nums">
-            <span>{integrity.counts.total} Lessons</span>
-            <span aria-hidden="true">·</span>
-            <span>{integrity.counts.quizzes} Quizzes</span>
-          </div>
-        </div>
-
+      <section aria-labelledby="gateway-title" className=" overflow-hidden">
         {/* Main Console Body */}
         <div className="gateway-layout grid gap-8 p-6 sm:p-10 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-7">
@@ -160,7 +147,7 @@ export const HomeGateway: React.FC<HomeGatewayProps> = ({ navigate, onOpenSearch
           {/* Right Technical Ecosystem Panel */}
           <div className="lg:col-span-5">
             <div className="inventory-panel rounded-xl border border-[#1e293b] bg-[#010409] p-5 font-mono text-xs leading-6 text-[#94a3b8]">
-              <div className="mb-3 flex items-center justify-between border-b border-[#1e293b] pb-2 text-[#f8fafc]">
+              <div className="mb-3 flex items-center justify-betweenpb-2 text-[#f8fafc]">
                 <span>Curriculum Inventory</span>
                 <span className="text-[#64ffda]">Ready</span>
               </div>
@@ -181,7 +168,7 @@ export const HomeGateway: React.FC<HomeGatewayProps> = ({ navigate, onOpenSearch
                   <span>HTML PDF Cheatsheets</span>
                   <span className="text-[#f8fafc]">5 downloadable guides</span>
                 </div>
-                <div className="flex justify-between border-t border-[#1e293b] pt-2">
+                <div className="flex justify-between pt-2">
                   <span>Your Local Progress</span>
                   <span className="text-[#64ffda]">
                     {state.completedIds.length} / {integrity.counts.total} completed
@@ -317,7 +304,7 @@ export const HomeGateway: React.FC<HomeGatewayProps> = ({ navigate, onOpenSearch
         ) : (
           /* Stage 2: Choose a Topic */
           <div className="card-surface topic-panel mt-6 p-6">
-            <div className="flex flex-col justify-between gap-4 border-b border-[#1e293b] pb-5 md:flex-row md:items-center">
+            <div className="flex flex-col justify-between gap-4 pb-5 md:flex-row md:items-center">
               <div>
                 <h3 className={`font-display text-xl font-bold ${TECH_CONFIG[selectedTech].textClass}`}>
                   {TECH_CONFIG[selectedTech].name} — {TECH_CONFIG[selectedTech].role}
@@ -342,9 +329,8 @@ export const HomeGateway: React.FC<HomeGatewayProps> = ({ navigate, onOpenSearch
                 type="search"
                 value={topicQuery}
                 onChange={(e) => setTopicQuery(e.target.value)}
-                placeholder={`Filter ${TECH_CONFIG[selectedTech].name} topics (e.g. ${
-                  selectedTech === 'html' ? 'form, semantic, table' : selectedTech === 'css' ? 'flex, grid, shadow' : 'array, async, dom'
-                })...`}
+                placeholder={`Filter ${TECH_CONFIG[selectedTech].name} topics (e.g. ${selectedTech === 'html' ? 'form, semantic, table' : selectedTech === 'css' ? 'flex, grid, shadow' : 'array, async, dom'
+                  })...`}
                 aria-label={`Search ${TECH_CONFIG[selectedTech].name} topics`}
                 className="w-full bg-transparent text-sm text-[#f8fafc] placeholder-[#94a3b8] focus:outline-none"
               />

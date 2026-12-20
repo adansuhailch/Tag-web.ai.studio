@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import BrandWebReveal from './BrandWebReveal';
 import { Download, ExternalLink, Menu, Search, X } from 'lucide-react';
 import { usePWAInstall } from '../utils/pwa';
@@ -19,6 +19,19 @@ export const Navbar: React.FC<NavbarProps> = ({ route, navigate, onOpenSearch })
     setMobileOpen(false);
     navigate(to);
   };
+
+  const brandRevealTimerRef = useRef<number | null>(null);
+
+  const clearBrandRevealTimer = () => {
+    if (brandRevealTimerRef.current !== null) {
+      window.clearTimeout(brandRevealTimerRef.current);
+      brandRevealTimerRef.current = null;
+    }
+  };
+
+  useEffect(() => {
+    return () => clearBrandRevealTimer();
+  }, []);
 
   const isDashboardActive =
     route.page === 'dashboard' ||
@@ -58,14 +71,21 @@ export const Navbar: React.FC<NavbarProps> = ({ route, navigate, onOpenSearch })
           {/* Zone 1: Brand Mark + Wordmark (single line, no pills or subtext) */}
           <a
             href="/"
-            onPointerEnter={(event) => launchBrandReveal(event.currentTarget)}
-            onFocus={(event) => launchBrandReveal(event.currentTarget)}
+            onPointerEnter={(event) => {
+              if (event.pointerType !== 'mouse') return;
+              const target = event.currentTarget;
+              clearBrandRevealTimer();
+              brandRevealTimerRef.current = window.setTimeout(() => {
+                launchBrandReveal(target);
+              }, 500);
+            }}
+            onPointerLeave={clearBrandRevealTimer}
             onClick={(event) => {
               event.preventDefault();
-              launchBrandReveal(event.currentTarget);
+              clearBrandRevealTimer();
               handleNav('/');
             }}
-            className="brand-link flex shrink-0 items-center gap-2.5 whitespace-nowrap text-lg font-bold tracking-tight text-[#f8fafc] transition-opacity hover:opacity-90"
+            className="brand-link flex shrink-0 items-center gap-2.5 whitespace-nowrap text-lg font-bold tracking-tight"
           >
             <img
               src="/assets/tag-web-logo.svg"
