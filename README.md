@@ -1,6 +1,16 @@
-# Tag Web
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/adansuhailch/Tag-web.ai.studio/main/public/assets/tag-web-logo.svg"
+    alt="Tag Web logo"
+    width="116"
+  />
+</p>
 
-**A free, interactive place to learn HTML, CSS, and JavaScript by reading, experimenting, and writing code.**
+<h1 align="center">Tag Web</h1>
+
+<p align="center">
+  <strong>A free, interactive place to learn HTML, CSS, and JavaScript by reading, experimenting, and writing code.</strong>
+</p>
 
 <p align="center">
   <a href="https://app-tagweb.vercel.app/"><strong>Open the Learning App →</strong></a>
