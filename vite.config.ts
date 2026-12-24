@@ -2,8 +2,8 @@ import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import fs from 'fs';
 import path from 'path';
-import {defineConfig} from 'vite';
-import {VitePWA} from 'vite-plugin-pwa';
+import { defineConfig } from 'vite';
+import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
   return {
@@ -26,7 +26,7 @@ export default defineConfig(() => {
           short_name: 'Tag Web',
           description:
             'Free, interactive web development learning platform for HTML, CSS, and JavaScript with live code editing, playgrounds, quizzes, and offline support.',
-          theme_color: '#0b0f19',
+          theme_color: '#010409',
           background_color: '#010409',
           display: 'standalone',
           start_url: '/',
@@ -104,7 +104,7 @@ export default defineConfig(() => {
           const srcAssets = path.resolve(import.meta.dirname, 'src/assets');
           const distAssets = path.resolve(distDir, 'src/assets');
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
-            fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
+            fs.cpSync(srcAssets, distAssets, { recursive: true, force: true });
           }
         },
       },
