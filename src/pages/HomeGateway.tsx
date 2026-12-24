@@ -118,15 +118,18 @@ export const HomeGateway: React.FC<HomeGatewayProps> = ({ navigate, onOpenSearch
               <button
                 type="button"
                 onClick={() => navigate('/dashboard')}
-                className="inline-flex items-center gap-2 rounded-lg bg-[#64ffda] px-5 py-2.5 text-sm font-bold text-[#010409] transition-opacity hover:opacity-90"
+                className="group inline-flex cursor-pointer items-center gap-2 rounded-lg bg-[#64ffda] px-5 py-2.5 text-sm font-bold text-[#010409] transition-all duration-200 hover:-translate-y-0.5 hover:opacity-95 hover:shadow-lg hover:shadow-[#64ffda]/25 active:scale-95"
               >
                 <span>Open Learning Dashboard</span>
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                <ArrowRight
+                  className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1"
+                  aria-hidden="true"
+                />
               </button>
               <button
                 type="button"
                 onClick={onOpenSearch}
-                className="inline-flex items-center gap-2 rounded-lg border border-[#1e293b] bg-[#0d1117] px-4 py-2.5 text-sm font-medium text-[#f8fafc] transition-colors hover:border-[#64ffda]"
+                className="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-[#1e293b] bg-[#0d1117] px-4 py-2.5 text-sm font-medium text-[#f8fafc] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#64ffda] hover:bg-[#64ffda]/10 hover:shadow-md hover:shadow-[#64ffda]/15 active:scale-95"
               >
                 <Search className="h-4 w-4 text-[#64ffda]" aria-hidden="true" />
                 <span>Search Any Topic</span>
